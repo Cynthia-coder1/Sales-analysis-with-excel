@@ -8,12 +8,15 @@
    ### Project Overview
 This sales analysis project focused on providing insights on sales performance within the United states over the past year. This project analysed sales to identify revenue trends, top- performing products, and under performing regions to support better business decisions.
 
- 
-  #### Objectives
+ #### Objectives
    - Analyze Overall sales performance
    - Identify Top-Performing products and region
    - Understand monthly sales trend.
 
+
+<img width="1229" height="636" alt="dashboard" src="https://github.com/user-attachments/assets/b828bd4e-4072-4041-92d1-028c80b4ec97" />
+
+ 
 ### Dataset
 The dataset was gotten from kaggle. The dataset contains detailed information on sales transactions including order date, region, Product-category, sales, and states.
 
